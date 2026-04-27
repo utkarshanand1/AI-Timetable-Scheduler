@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/anim_item_fall_down.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/anim/item_fall_down.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_contact.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_contact.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_screen_gradient.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_screen_gradient.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_glass_panel.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_glass_panel.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_item_dashboard_info.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/item_dashboard_info.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_soft_card_amber.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_soft_card_amber.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_login.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/anim_enter_from_bottom.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/anim/enter_from_bottom.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_item_timetable_header.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/item_timetable_header.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_details.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_details.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_soft_card_green.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_soft_card_green.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_hero_gradient.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_hero_gradient.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_reviews.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_reviews.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_splash.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_timetable_row_conflict.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_timetable_row_conflict.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/anim_pop_in.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/anim/pop_in.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_onboarding.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_timetable_row_normal.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_timetable_row_normal.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_item_timetable_row.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/item_timetable_row.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_app_icon.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/app_icon.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_faculty.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_faculty.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/layout_activity_main.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/drawable_bg_soft_card_blue.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/drawable/bg_soft_card_blue.xml"
+    },
+    {
+        "merged": "com.smarttimetable.scheduler.app-merged_res-48:/anim_layout_fall_down.xml.flat",
+        "source": "com.smarttimetable.scheduler.app-main-49:/anim/layout_fall_down.xml"
+    }
+]
